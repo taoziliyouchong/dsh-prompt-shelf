@@ -61,7 +61,7 @@ dsh plugin --profile desktop add dsh-prompt-shelf
 ```
 
 装完重启 DSH。用别的 profile 就把 `desktop` 换成你的 profile 名。
-要求：DSH 0.2.1 及以上的桌面端或 `dsh web`（0.2.1-alpha.3、0.2.2-rc.1 验证通过）。要求 DSH >= 0.2.1-alpha.1（下限按用到的服务与槽在 alpha.1 已存在推定）；实测 0.2.1-alpha.3、0.2.2-rc.1，更高版本未验证。
+要求：DSH 0.2.1 及以上的桌面端或 `dsh web`。要求 DSH >= 0.2.1-alpha.1。
 
 ## 机制
 
